@@ -1,0 +1,14 @@
+d:\New folder\Jan8\bin\Debug\net10.0\Jan8.exe
+d:\New folder\Jan8\bin\Debug\net10.0\Jan8.deps.json
+d:\New folder\Jan8\bin\Debug\net10.0\Jan8.runtimeconfig.json
+d:\New folder\Jan8\bin\Debug\net10.0\Jan8.dll
+d:\New folder\Jan8\bin\Debug\net10.0\Jan8.pdb
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.GeneratedMSBuildEditorConfig.editorconfig
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.AssemblyInfoInputs.cache
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.AssemblyInfo.cs
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.csproj.CoreCompileInputs.cache
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.dll
+d:\New folder\Jan8\obj\Debug\net10.0\refint\Jan8.dll
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.pdb
+d:\New folder\Jan8\obj\Debug\net10.0\Jan8.genruntimeconfig.cache
+d:\New folder\Jan8\obj\Debug\net10.0\ref\Jan8.dll

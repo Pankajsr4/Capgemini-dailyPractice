@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "/YbfzetWRZg=",
+  "success": true,
+  "projectFilePath": "D:\\New folder\\LinqDemoApp\\LinqDemoApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASUS\\.nuget\\packages\\system.data.datasetextensions\\4.5.0\\system.data.datasetextensions.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}

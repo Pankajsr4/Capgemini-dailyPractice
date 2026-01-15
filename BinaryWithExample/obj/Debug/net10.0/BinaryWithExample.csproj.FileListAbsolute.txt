@@ -1,0 +1,14 @@
+D:\New folder\BinaryWithExample\bin\Debug\net10.0\BinaryWithExample.exe
+D:\New folder\BinaryWithExample\bin\Debug\net10.0\BinaryWithExample.deps.json
+D:\New folder\BinaryWithExample\bin\Debug\net10.0\BinaryWithExample.runtimeconfig.json
+D:\New folder\BinaryWithExample\bin\Debug\net10.0\BinaryWithExample.dll
+D:\New folder\BinaryWithExample\bin\Debug\net10.0\BinaryWithExample.pdb
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.AssemblyInfoInputs.cache
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.AssemblyInfo.cs
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.csproj.CoreCompileInputs.cache
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.dll
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\refint\BinaryWithExample.dll
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.pdb
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\BinaryWithExample.genruntimeconfig.cache
+D:\New folder\BinaryWithExample\obj\Debug\net10.0\ref\BinaryWithExample.dll

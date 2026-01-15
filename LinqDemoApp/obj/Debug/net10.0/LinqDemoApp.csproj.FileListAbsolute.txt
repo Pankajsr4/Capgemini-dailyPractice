@@ -1,0 +1,14 @@
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.AssemblyInfoInputs.cache
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.AssemblyInfo.cs
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.csproj.CoreCompileInputs.cache
+D:\New folder\LinqDemoApp\bin\Debug\net10.0\LinqDemoApp.exe
+D:\New folder\LinqDemoApp\bin\Debug\net10.0\LinqDemoApp.deps.json
+D:\New folder\LinqDemoApp\bin\Debug\net10.0\LinqDemoApp.runtimeconfig.json
+D:\New folder\LinqDemoApp\bin\Debug\net10.0\LinqDemoApp.dll
+D:\New folder\LinqDemoApp\bin\Debug\net10.0\LinqDemoApp.pdb
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.dll
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\refint\LinqDemoApp.dll
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.pdb
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\LinqDemoApp.genruntimeconfig.cache
+D:\New folder\LinqDemoApp\obj\Debug\net10.0\ref\LinqDemoApp.dll

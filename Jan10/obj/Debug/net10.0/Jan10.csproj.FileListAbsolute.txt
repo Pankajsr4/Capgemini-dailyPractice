@@ -1,0 +1,14 @@
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.GeneratedMSBuildEditorConfig.editorconfig
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.AssemblyInfoInputs.cache
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.AssemblyInfo.cs
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.csproj.CoreCompileInputs.cache
+D:\New folder\Jan10\bin\Debug\net10.0\Jan10.exe
+D:\New folder\Jan10\bin\Debug\net10.0\Jan10.deps.json
+D:\New folder\Jan10\bin\Debug\net10.0\Jan10.runtimeconfig.json
+D:\New folder\Jan10\bin\Debug\net10.0\Jan10.dll
+D:\New folder\Jan10\bin\Debug\net10.0\Jan10.pdb
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.dll
+D:\New folder\Jan10\obj\Debug\net10.0\refint\Jan10.dll
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.pdb
+D:\New folder\Jan10\obj\Debug\net10.0\Jan10.genruntimeconfig.cache
+D:\New folder\Jan10\obj\Debug\net10.0\ref\Jan10.dll
