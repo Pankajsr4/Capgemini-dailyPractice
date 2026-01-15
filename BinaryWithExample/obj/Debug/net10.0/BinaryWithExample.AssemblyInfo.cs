@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BinaryWithExample")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f0d845abbdc0622204a136db0df91357ad4152a")]
 [assembly: System.Reflection.AssemblyProductAttribute("BinaryWithExample")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BinaryWithExample")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
